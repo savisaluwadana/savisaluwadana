@@ -1,20 +1,115 @@
-# Hi, I'm Savi Saluwadana
+# Savi Saluwadana
 
-**Software Engineer · Product Builder · Technology Enthusiast**
+**Platform Engineering / Agentic Systems Architecture / Product Engineering**
 
-I enjoy building software products across industries and exploring the engineering behind them — from e-commerce platforms and enterprise applications to cloud-native infrastructure and agentic AI systems.
+Software engineer building and exploring cloud-native platforms, reliable agentic applications and digital products across industries. I approach software through the entire lifecycle: domain design, application architecture, developer experience, infrastructure, delivery and reliability.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292f?style=for-the-badge&logo=github&logoColor=white)](https://savisaluwadana.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/savi-saluwadana-3911331b2/) [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@savisaluwadana) [![DEV Community](https://img.shields.io/badge/DEV%20Community-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/savi_saluwadana) [![daily.dev](https://img.shields.io/badge/daily.dev-252525?style=for-the-badge&logo=dailydotdev&logoColor=white)](https://daily.dev/savisaluwadana)
 
-## What I'm interested in
+[Architecture](#01--architecture) · [Engineering Lab](#02--interactive-engineering-lab) · [Systems catalog](#03--systems-catalog) · [Toolchain](#04--engineering-toolchain) · [Research and writing](#05--research-and-writing)
 
-- **Agentic AI and infrastructure** — agent runtimes, MCP, orchestration, tool permissions, evaluation and recoverable workflows.
-- **E-commerce and digital marketplaces** — discovery, commerce, recurring orders, service fulfillment and product experience.
-- **Cloud-native and platform engineering** — Kubernetes, developer platforms, GitOps, deployment automation and reliability.
-- **Distributed systems and backend engineering** — concurrency, data consistency, APIs, system design and fault tolerance.
-- **Product engineering and research** — turning business problems into useful software, experimenting and writing about technical decisions.
+## 01 / Architecture
 
-## Technology stack
+[![Platform engineering and agentic systems reference model](assets/platform-architecture.svg)](https://savisaluwadana.github.io/engineering/)
+
+A reference model for how I think about platforms, application authority and agent execution. It is a conceptual design, not a claim of a single deployed platform.
+
+| Engineering domain | Focus |
+| :--- | :--- |
+| Developer platforms | Internal developer platforms, golden paths, service catalogs, self-service delivery and developer experience |
+| Cloud-native infrastructure | Kubernetes, containers, GitOps, infrastructure as code and delivery automation |
+| Agentic solution architecture | Bounded agent loops, authenticated MCP tools, human approval, durable state and evaluation |
+| Distributed systems | Idempotency, consistency, transactions, failure isolation, recoverability and observability |
+| Business and product systems | E-commerce, marketplaces, multi-tenant SaaS and workflow automation |
+
+<details>
+<summary><b>Architecture decision records / engineering principles</b> — expand</summary>
+
+| Decision | Rationale |
+| :--- | :--- |
+| Boundaries before microservices | Begin with cohesive modules; distribute only where scaling, ownership or failure boundaries justify it. |
+| Application owns authorization | Resolve identity and tenant context at the domain boundary; agents never bypass application policy. |
+| Persist execution state | Make work recoverable; use idempotent mutations, outboxes and explicit approval where appropriate. |
+| Design around invariants | Use transactions, constraints, safe concurrency and reproducible tests. |
+| Paved roads, not black boxes | Keep deployment contracts, observability, ownership and escape hatches visible. |
+| Evidence before claims | Distinguish teaching models, architecture proposals and measured production outcomes. |
+
+Read the [architecture reference](https://savisaluwadana.github.io/engineering/) and [agentic systems reference](https://savisaluwadana.github.io/engineering/agentic-systems/).
+
+</details>
+
+<details>
+<summary><b>Agentic architecture / execution contract</b> — expand</summary>
+
+```text
+Intent → Plan → Policy check → Tool execution → Observe → Evaluate → Stop
+                    │                │
+                    ├─ Approval      ├─ Durable state
+                    └─ Tenant scope  └─ Trace / evidence
+```
+
+- Authenticate every request and enforce application-owned tool permissions.
+- Bound steps, cost and time; define explicit completion and failure conditions.
+- Persist execution state and make side effects safe to retry.
+- Capture traces, evaluate outcomes and route consequential actions through approval.
+
+[Agent harness architecture](https://savisaluwadana.github.io/insights/ai-agent-harness-architecture/) · [Durable agentic workflows](https://savisaluwadana.github.io/insights/durable-agentic-workflows/)
+
+</details>
+
+## 02 / Interactive Engineering Lab
+
+[![Run three reproducible engineering models](assets/engineering-lab.svg)](https://savisaluwadana.github.io/lab/)
+
+| Experiment | Invariant | Launch |
+| :--- | :--- | :--- |
+| Retry safety | One effect per unique request | [Run model ↗](https://savisaluwadana.github.io/lab/#retries) |
+| Concurrent reservations | Accepted bookings never exceed capacity | [Run model ↗](https://savisaluwadana.github.io/lab/#reservations) |
+| Agent authorization | Tenant, role and approval checks must pass | [Run model ↗](https://savisaluwadana.github.io/lab/#permissions) |
+
+Explore unsafe and protected designs, change parameters and inspect execution traces in the browser. These are deterministic teaching models, not production benchmarks. [Models and tests](https://github.com/savisaluwadana/savisaluwadana.github.io/tree/main/lab).
+
+## 03 / Systems catalog
+
+A portfolio of products, prototypes, research projects and contribution work. Each system has its own scope and development status.
+
+| System | Domain | Architecture focus |
+| :--- | :--- | :--- |
+| [Saelior](https://saelior.com/) | Agentic business OS | [Workflow execution, tools and governance](https://savisaluwadana.github.io/projects/saelior/) |
+| [RETRACT](https://github.com/savisaluwadana/RETRACT) | Agent infrastructure | Causal recovery, provenance and execution evidence |
+| [FreshPick](https://freshpick.lk/) | E-commerce & food discovery | [Commerce, recurring delivery and community](https://savisaluwadana.github.io/products/freshpick/) |
+| [Blu](https://blu.lk/) | Service marketplace | [Booking, fulfillment and customer/worker journeys](https://savisaluwadana.github.io/products/blu/) |
+| [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event technology | Go-backed event workflows and transaction-aware booking |
+| [EventOS](https://savisaluwadana.github.io/products/eventos/) | Events & procurement | Provider matching, event procurement and payment workflows |
+| [Ad Performance Analysis Agent](https://savisaluwadana.github.io/products/ad-performance-agent/) | Marketing & advertising | Agent-assisted advertising analysis |
+| [Avara](https://savisaluwadana.github.io/products/avara/) | Real estate | Property discovery and intelligence |
+| [Property Management OS](https://savisaluwadana.github.io/products/property-os/) | Enterprise SaaS | Multi-tenant rental operations and authorized agent tools |
+| [TimelyHelp](https://timelyhelp.lk/) | Healthtech | [Product and frontend engineering](https://savisaluwadana.github.io/products/timelyhelp/) |
+| [Pain Intelligence Lab](https://savisaluwadana.github.io/products/pain-intelligence/) | Research tooling | Evidence-linked discovery and local research |
+
+<details>
+<summary><b>Browse the full industry landscape</b> — expand</summary>
+
+
+
+| Industry | Example applications |
+| :--- | :--- |
+| Food, retail and hospitality | FreshPick, [NexusPOS](https://savisaluwadana.github.io/products/nexus-pos/), [Plate Restaurant OS](https://savisaluwadana.github.io/products/restaurantos/) |
+| Real estate and property | Avara, [Property Management OS](https://savisaluwadana.github.io/products/property-os/) |
+| Healthcare and mental health | TimelyHelp, [MediCare](https://savisaluwadana.github.io/products/medicare/) |
+| Home and professional services | Blu |
+| Finance and accounting | [Acme Accounting](https://savisaluwadana.github.io/products/acme-accounting/) |
+| Human resources | [Advance HRIS](https://savisaluwadana.github.io/products/advance-hris/) |
+| Education | [Academix](https://savisaluwadana.github.io/products/academix/) |
+| Events and procurement | EventMesh, [EventOS](https://savisaluwadana.github.io/products/eventos/) |
+| Marketing and advertising | [Ad Performance Analysis Agent](https://savisaluwadana.github.io/products/ad-performance-agent/), Saelior |
+| Technology, media and research | [RapidReach](https://savisaluwadana.github.io/products/rapidreach/), Pain Intelligence Lab, RETRACT |
+
+[Explore the full product portfolio](https://savisaluwadana.github.io/products/)
+
+</details>
+
+## 04 / Engineering toolchain
 
 Technologies I work with or actively explore, grouped by engineering area.
 
@@ -38,65 +133,20 @@ Technologies I work with or actively explore, grouped by engineering area.
 
 ![LLMs](https://img.shields.io/badge/LLMs-444444?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-333333?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Agent Orchestration](https://img.shields.io/badge/Agent%20Orchestration-555555?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-555555?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-444444?style=flat-square&logo=langgraph&logoColor=white)
 
-## Products and projects
+<details>
+<summary><b>Engineering interests and exploration areas</b> — expand</summary>
 
-| Project | Focus |
-| :--- | :--- |
-| [FreshPick](https://freshpick.lk/) · [Architecture](https://savisaluwadana.github.io/products/freshpick/) | Food discovery, commerce, community and recurring delivery workflows |
-| [Saelior](https://saelior.com/) · [Architecture](https://savisaluwadana.github.io/projects/saelior/) | Agentic business platform, durable workflows and human oversight |
-| [Blu](https://blu.lk/) · [Architecture](https://savisaluwadana.github.io/products/blu/) | Home-services marketplace, booking and fulfillment |
-| [Avara Real Estate](https://savisaluwadana.github.io/products/avara/) | Property discovery and real-estate intelligence |
-| [TimelyHelp](https://timelyhelp.lk/) · [Portfolio](https://savisaluwadana.github.io/products/timelyhelp/) | Product and frontend engineering for healthcare discovery |
-| [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event technology and transaction-aware booking |
-| [RETRACT](https://github.com/savisaluwadana/RETRACT) | Exploring causal recovery and evidence for agentic systems |
-| [Pain Intelligence Lab](https://savisaluwadana.github.io/products/pain-intelligence/) | Evidence-linked problem discovery and local research tools |
+- Internal developer platforms, platform APIs and self-service infrastructure
+- Kubernetes, GitOps, CI/CD and infrastructure automation
+- Agent harnesses, MCP, durable execution, RAG, policy and evaluation
+- E-commerce, digital marketplaces, enterprise software and marketing automation
+- Distributed systems, fault tolerance, data consistency and systems research
 
-Projects span development, research, pilots and product work; their individual pages describe current scope and implementation status.
+</details>
 
-## Industries I've built or explored applications for
+## 05 / Research and writing
 
-| Industry | Example applications |
-| :--- | :--- |
-| Food, retail and hospitality | FreshPick, [NexusPOS](https://savisaluwadana.github.io/products/nexus-pos/), [Plate Restaurant OS](https://savisaluwadana.github.io/products/restaurantos/) |
-| Real estate and property | Avara, [Property Management OS](https://savisaluwadana.github.io/products/property-os/) |
-| Healthcare and mental health | TimelyHelp, [MediCare](https://savisaluwadana.github.io/products/medicare/) |
-| Home and professional services | Blu |
-| Finance and accounting | [Acme Accounting](https://savisaluwadana.github.io/products/acme-accounting/) |
-| Human resources | [Advance HRIS](https://savisaluwadana.github.io/products/advance-hris/) |
-| Education | [Academix](https://savisaluwadana.github.io/products/academix/) |
-| Events and procurement | EventMesh, [EventOS](https://savisaluwadana.github.io/products/eventos/) |
-| Marketing and advertising | [Ad Performance Analysis Agent](https://savisaluwadana.github.io/products/ad-performance-agent/), Saelior |
-| Technology, media and research | [RapidReach](https://savisaluwadana.github.io/products/rapidreach/), Pain Intelligence Lab, RETRACT |
-
-[Explore the full product portfolio](https://savisaluwadana.github.io/products/)
-
-## Competitions and hackathons
-
-| Programme | Project / participation |
-| :--- | :--- |
-| Kiro Kiroween Hackathon 2026 | **Parallel** — deterministic simulation; submitted |
-| Microsoft Imagine Cup 2027 | **Saelior** — registered, preparing entry |
-| Reddit Devvit Hackathon 2026 | **The Unknown Rule** — in development |
-| Relate Hackathon 2026 | **RETRACT** — agent recovery infrastructure; in development |
-
-## Architecture principles
-
-| Principle | What it means in practice |
-| :--- | :--- |
-| Boundaries before microservices | Start with cohesive domain modules. Extract services when independent ownership, scaling or failure isolation justifies the cost. |
-| Correctness before convenience | Make invariants explicit. Use transactions, constraints and idempotency to protect state under retries and concurrency. |
-| Authority belongs to the application | Enforce tenant isolation and permissions at the domain boundary. Agent tools use the same authorized interfaces as other clients. |
-| Durable execution over fragile orchestration | Persist workflow state, design for recovery, separate proposals from side effects and require approval for consequential actions. |
-| Abstraction without opacity | Build paved roads for developers while preserving observability, ownership, failure signals and escape hatches. |
-| Evidence over assumptions | Use reproducible tests, traces and measured experiments. Distinguish implemented behavior from proposals and simulated outcomes. |
-
-## Interactive Engineering Lab
-
-[![Explore the Engineering Lab — three interactive models for retries, concurrency and authorization](assets/engineering-lab.svg)](https://savisaluwadana.github.io/lab/)
-
-Try [idempotent retries](https://savisaluwadana.github.io/lab/#retries), [concurrent reservations](https://savisaluwadana.github.io/lab/#reservations) and [agent authorization](https://savisaluwadana.github.io/lab/#permissions). These are deterministic educational models, not production benchmarks.
-
-## Latest engineering notes
+### Latest engineering notes
 
 | Article | Updated |
 | :--- | :--- |
@@ -115,6 +165,17 @@ Try [idempotent retries](https://savisaluwadana.github.io/lab/#retries), [concur
 
 [Read more on Medium](https://medium.com/@savisaluwadana) · [Follow on DEV Community](https://dev.to/savi_saluwadana) · [Find me on daily.dev](https://daily.dev/savisaluwadana)
 
+## 06 / Competitions and experiments
+
+| Programme | Project / participation |
+| :--- | :--- |
+| Kiro Kiroween Hackathon 2026 | **Parallel** — deterministic simulation; submitted |
+| Microsoft Imagine Cup 2027 | **Saelior** — registered, preparing entry |
+| Reddit Devvit Hackathon 2026 | **The Unknown Rule** — in development |
+| Relate Hackathon 2026 | **RETRACT** — agent recovery infrastructure; in development |
+
 ---
 
-*Build, explore, learn and share.*
+**Design for correctness. Build for change. Operate with evidence.**
+
+[Explore the portfolio](https://savisaluwadana.github.io/) · [Read on Medium](https://medium.com/@savisaluwadana) · [Open the Engineering Lab](https://savisaluwadana.github.io/lab/)
