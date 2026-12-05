@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="266" viewBox="0 0 900 266" role="img" aria-labelledby="title desc">
+  <title id="title">Interactive Engineering Lab</title>
+  <desc id="desc">Three reproducible models: idempotency, concurrent reservations and agent authorization.</desc>
+  <rect x="1" y="1" width="898" height="264" rx="15" fill="#14181b" stroke="#41484a" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.7" fill="#c7f45a">
+    <text x="30" y="30">ENGINEERING / REPRODUCIBLE MODELS</text>
+    <text x="870" y="30" text-anchor="end">LAB / 03</text>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="30" y="66" font-size="30" font-weight="700" fill="#f4f5f0">Understand the system.</text>
+    <text x="31" y="89" font-size="14" fill="#bfc8c7">Change inputs. Inspect traces. Test the invariant.</text>
+  </g>
+  <g fill="#202629" stroke="#424b4d">
+    <rect x="30" y="108" width="268" height="102" rx="8"/>
+    <rect x="316" y="108" width="268" height="102" rx="8"/>
+    <rect x="602" y="108" width="268" height="102" rx="8"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" fill="#c7f45a">
+    <text x="44" y="127">01 / RETRY SAFETY</text><text x="330" y="127">02 / CONCURRENCY</text><text x="616" y="127">03 / AUTHORIZATION</text>
+  </g>
+  <g stroke="#a6b2ad" stroke-width="1.5" fill="none" stroke-linejoin="round">
+    <path d="M57 144h20l22 13M57 157h42M57 170h20l22-13M130 157h27"/>
+    <rect x="100" y="143" width="30" height="28" rx="4"/>
+    <path d="M345 143h18l23 14M345 157h41M345 171h18l23-14M416 157h20"/>
+    <rect x="386" y="143" width="30" height="28" rx="4"/>
+    <path d="M630 157h38M700 157h23"/><path d="M684 140l16 8v12q0 9-16 15-16-6-16-15v-12z"/>
+  </g>
+  <g fill="#c7f45a">
+    <circle cx="52" cy="144" r="4"/><circle cx="52" cy="157" r="4"/><circle cx="52" cy="170" r="4"/>
+    <circle cx="162" cy="157" r="5"/><circle cx="340" cy="143" r="4"/><circle cx="340" cy="157" r="4"/><circle cx="340" cy="171" r="4"/>
+    <rect x="441" y="150" width="13" height="14" rx="2"/><rect x="458" y="150" width="13" height="14" rx="2"/><rect x="475" y="150" width="13" height="14" rx="2"/>
+    <circle cx="625" cy="157" r="5"/><circle cx="733" cy="157" r="9"/>
+  </g>
+  <g fill="none" stroke="#c7f45a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 157l5 5 9-10M394 157l5 5 9-10M679 157l4 4 7-9"/>
+  </g>
+  <path d="M729 157l3 3 5-6" stroke="#14181b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f4f5f0" font-weight="600">
+    <text x="44" y="194">One effect per unique request</text><text x="330" y="194">Never exceed capacity</text><text x="616" y="194">Policy before side effects</text>
+  </g>
+  <text x="30" y="240" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#bfc8c7">Deterministic teaching models · Not production benchmarks</text>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700"><rect x="709" y="220" width="161" height="30" rx="5" fill="#c7f45a"/><text x="789" y="240" text-anchor="middle" fill="#14181b">Open interactive lab →</text></g>
+</svg>
