@@ -6,9 +6,11 @@ Software Engineering · Platform Engineering · Agentic Systems Architecture
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Go, Java, Python, TypeScript, JavaScript, PHP |
-| Application Development | Spring Boot, Next.js, React, Node.js, Laravel, Flutter, React Native |
-| Cloud & DevOps | Kubernetes, Docker, Terraform, Argo CD, Linux, GitHub Actions, AWS, Azure, Vercel |
+| Languages | Go, Rust, Java, C++, Python, TypeScript, JavaScript, PHP |
+| Backend | Spring Boot, Laravel, Node.js, NestJS, Express.js, Fastify, FastAPI, Chi |
+| Frontend & Mobile | Next.js, React, Flutter, React Native |
+| Cloud | AWS, Microsoft Azure, Google Cloud (GCP), Vercel |
+| DevOps & Platform | Kubernetes, Docker, Terraform, Argo CD, Linux, GitHub Actions |
 | Data | PostgreSQL, Supabase, MongoDB, Prisma |
 | AI & Agents | LLMs, MCP, RAG, LangChain, LangGraph |
 
