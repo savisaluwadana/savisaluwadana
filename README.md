@@ -4,6 +4,8 @@ Software Engineering · Platform Engineering · Agentic Systems Architecture
 
 ## Tech Stack
 
+Technologies I work with and actively explore.
+
 | Area | Technologies |
 | --- | --- |
 | Languages | Go, Rust, Java, C++, Python, TypeScript, JavaScript, PHP |
@@ -12,7 +14,10 @@ Software Engineering · Platform Engineering · Agentic Systems Architecture
 | Cloud | AWS, Microsoft Azure, Google Cloud (GCP), Vercel |
 | DevOps & Platform | Kubernetes, Docker, Terraform, Argo CD, Linux, GitHub Actions |
 | Data | PostgreSQL, Supabase, MongoDB, Prisma |
+| Machine Learning & Deep Learning | PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers |
+| Data Science & Computer Vision | NumPy, pandas, OpenCV |
 | AI & Agents | LLMs, MCP, RAG, LangChain, LangGraph |
+| MLOps & LLMOps | MLflow, model deployment, evaluation and monitoring |
 
 ## Engineering Interests
 
